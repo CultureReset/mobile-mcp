@@ -1,11 +1,22 @@
-> **CultureReset fork of [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp).** An MCP server that lets AI agents drive iOS and Android apps on simulators, emulators and real devices.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/mobile-next/mobile-mcp).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp). An MCP server that lets AI agents drive iOS and Android apps on simulators, emulators and real devices.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **License:** Apache-2.0, from upstream.
+
+### What this fork changes
+
+Compared with upstream `main` (checked 2026-12-07), the default branch `main` has 1 CultureReset commit and is 91 upstream commits behind:
+
+- `3b1eda8` (2026-11-11) "docs: add a clear README of what this repo is and how it works". This added an 11-line "CultureReset fork" banner at the top of `README.md`. No code, config or other files changed. This section replaces that banner.
+
+The default branch has **no code changes**. Everything below this section is upstream's code and README as of the last sync.
+
+**Last month (since 2026-11-07):** `3b1eda8` 2026-11-11 docs: add a clear README of what this repo is and how it works.
+
+For updates and issues, use [upstream](https://github.com/mobile-next/mobile-mcp). The upstream README follows unchanged.
 
 ---
 
